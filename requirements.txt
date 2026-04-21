@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+asyncpg
+httpx
+fastmcp
+python-dotenv
+pandas
+openpyxl
+google-api-python-client
+google-auth-httplib2
